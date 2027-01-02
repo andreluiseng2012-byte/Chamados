@@ -1,0 +1,12 @@
+{
+  "name": "CallTech Cliente",
+  "short_name": "CallTech",
+  "start_url": "cliente.html",
+  "display": "standalone",
+  "background_color": "#14244d",
+  "theme_color": "#14244d",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
